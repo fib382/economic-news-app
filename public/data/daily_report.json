@@ -1,31 +1,31 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T03:24:00.750046+09:00",
+  "generated_at": "2026-11-30T12:05:21.757820+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
     {
       "title": "イラン・中東情勢",
-      "summary": "イラン・中東情勢では、Arab News | Iran stands firm on Hormuz plan after US rejection / Seven conditions , one chokepoint and no talks : Iran shuts door on US negotiations over Hormuz / Iran Pressed to Make Nuclear Concessions to Revive Peace Talks With U . S .  が主な確認材料です。",
+      "summary": "イラン・中東情勢では、Iran IRGC claims capture of unmanned US submersible Remus 600 in Strait of Hormuz / Iran Threatens More Powerful Strikes if US , Israel Attack Tehran Again / Arab News | Iran stands firm on Hormuz plan after US rejection が主な確認材料です。",
       "importance": "A",
       "source_item_ids": [
+        "fabd27d8bb9a346c64c12a836f2c451dd2ecbc36f4e3a028fada3f7f035cdc95",
+        "18ff95fb470d84e020b9fd6086ef294548e25b1ae4b88c65127c7b213d3ae078",
         "fb8cd03572dc2ff2393945dbbe96bbd21036bbcdca2c496a573b7a8ab58741af",
         "bced9d79c281e4f5a45a4eddcf30fbb65a1b48edf887f35624b9c835c30220a6",
-        "3c6acacb9660eb4f5b14bd2c79d0332668afa8fc0517678bc9b872bbe9ab2c48",
-        "341bd8d345c5e4127e9384e6657acb9a0e0e9318f1206bcc8bc749225458b978",
-        "3d7e35c07055852d5e140905c7fbd2090d8a8254885b53b5841d25bc0ce9ab24"
+        "3c6acacb9660eb4f5b14bd2c79d0332668afa8fc0517678bc9b872bbe9ab2c48"
       ]
     },
     {
       "title": "FRB",
-      "summary": "FRBでは、Federal Reserve Board and Federal Open Market Committee release economic projections from the September 15-16 FOMC meeting / Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026 / Federal Reserve issues FOMC statement が主な確認材料です。",
+      "summary": "FRBでは、Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026 / Federal Reserve issues FOMC statement / Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances が主な確認材料です。",
       "importance": "A",
       "source_item_ids": [
-        "d3d6103e4cd81a861785618a01151ab419c505c1feca64620cfe6262fb8be5ba",
         "21f093962e8ae4105c693c2a2f9fbbfa5b982ba6b14b8e0a84a1efd1e7c6b5df",
         "24036bbeb1d7b475f5bc1b0f33428f474048f818ed5d48a0656726767968a965",
         "4b7982c1732e02088bd25798dadf12ff23ada92d7c2604c3af900886ba89d4d2",
-        "6cb395a3e945277255e096f1b2b5eeaa551e8d2710160538855d0855eca4c29c"
+        "6cb395a3e945277255e096f1b2b5eeaa551e8d2710160538855d0855eca4c29c",
+        "5b33f78184877953ab12e844d6605a29e5a1c03ab5b56f9940cc368f62c86ce3"
       ]
     },
     {
@@ -39,26 +39,26 @@
     },
     {
       "title": "要人発言",
-      "summary": "要人発言では、Bowman, Initial Findings from Independent Review of Silicon Valley Bank / Bowman, The Final Chapter on Modernizing Bank Regulatory Stress Testing / Cook, An Update on AI and the Economy が主な確認材料です。",
+      "summary": "要人発言では、Cook, An Update on AI and the Economy / Bowman, Opening Remarks / Barr, Economic Conditions and Monetary Policy が主な確認材料です。",
       "importance": "B",
       "source_item_ids": [
-        "e7ca47fea1ecde3684b00c78678adce805d6c1271e3eafde686a7618c10c99cb",
-        "2d66c1e4e2ae4de8aa5756c9836390ae878a082c453215ef54ddb9ea5a7b11a2",
         "08b8e54002c8100ca6b4a4d613d9e7c965df6bb27caa94cd43d3a157fd326e4d",
         "9652df2ad06c485806d1321b04b1e1eb5ba24abc123562a47943745f3b2f223b",
-        "1119762707e55b7a67240b387e750c5658c1f922d6158f93dca2648e5db9bef2"
+        "1119762707e55b7a67240b387e750c5658c1f922d6158f93dca2648e5db9bef2",
+        "73504c17a728aaa8e21f58e790c0c1e18ed96965d92c520a5e9d09a65a203d65",
+        "1085575dc81b4aa0d2ef300fa839aa5181ae17dc81e85ceaf9e5842b1098a26b"
       ]
     },
     {
       "title": "その他",
-      "summary": "その他では、BMde Trumpa cevap gecikmedi ! Pezeşkiyan fotoğrafları gösterdi / Mesud Pezeşkiyan , BM Genel Kurulunda konuştu : İran terörist değil , kendini savunuyor / Пезешкиан с трибуны ООН заявил , что Иран не откажется от ядерной программы が主な確認材料です。",
+      "summary": "その他では、İran Cumhurbaşkanı Pezeşkiyan , BM kürsüsüne katledilen çocukların fotoğraflarıyla çıktı :  Biz terörist değil , terörün kurbanıyız   / Pezeşkiyandan ABD ve İsraile sert mesajlar :  Kabul etmiyoruz   / Кто моргнет первым : Трамп бросил на стол переговоров новый козырь が主な確認材料です。",
       "importance": "C",
       "source_item_ids": [
-        "6412af1ad7d49671ccd1b1400afbf74b452d34eec9e5debb4ff605c0bbbf6b01",
-        "3aa502eb0af223bdd116e64d3735f7dbc7b72408382f6c36916f834564a5e3c5",
-        "d97a47d1ca04af3eb2a230c9b837aff26452de5d0ee4876bb290326981bc244b",
-        "4c888a1becc53dfc2b3a5748e4c2b81259aeb23fb2f98b655208d54219edac2c",
-        "ede841b28e7b467c97f0486c39ea0243b065920b62a8696308b55aa2c19b511c"
+        "ede841b28e7b467c97f0486c39ea0243b065920b62a8696308b55aa2c19b511c",
+        "ea12b921d509461376ce68c8e880bab43729a722561a9588770c0314d9852022",
+        "db563645179b21fcfcf96ef4ec40aa3a380b0b5d28515f53eee0765bd8ea15d8",
+        "0687c009a64693a98982faa3a80591bf2476cd897f6ad932565eb12f7f84d923",
+        "c2ea84f34fd509958c3cd0c42de869bcd3010e8f427ef0f598f6b60472e373a4"
       ]
     }
   ],
