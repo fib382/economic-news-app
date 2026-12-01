@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T19:20:31.847781+09:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T07:06:18.775116+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
@@ -30,11 +30,11 @@
     },
     {
       "title": "為替",
-      "summary": "為替では、Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions / Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans が主な確認材料です。",
+      "summary": "為替では、Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans / Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions が主な確認材料です。",
       "importance": "C",
       "source_item_ids": [
-        "2fc340e85ff5ede11d04f27d346dfcc86c057de6fe9e0ce0f38919b9b063d2fd",
-        "023d985c99fbd5edad05da483a6b0177e5df44385aa4e6b6857d49604c24f937"
+        "023d985c99fbd5edad05da483a6b0177e5df44385aa4e6b6857d49604c24f937",
+        "2fc340e85ff5ede11d04f27d346dfcc86c057de6fe9e0ce0f38919b9b063d2fd"
       ]
     },
     {
@@ -51,14 +51,14 @@
     },
     {
       "title": "その他",
-      "summary": "その他では、Pezeşkiyandan ABD ve İsraile sert mesajlar :  Kabul etmiyoruz   / Кто моргнет первым : Трамп бросил на стол переговоров новый козырь / Дипломаты Катара пытаются возобновить ядерную сделку США и Ирана | MigNews - Новости Израиля и Мира на русском языке が主な確認材料です。",
+      "summary": "その他では、Кто моргнет первым : Трамп бросил на стол переговоров новый козырь / Дипломаты Катара пытаются возобновить ядерную сделку США и Ирана | MigNews - Новости Израиля и Мира на русском языке / عراقچی : جنگ و محاصره شدن ایران عامل ناامنی در تنگه هرمز است が主な確認材料です。",
       "importance": "C",
       "source_item_ids": [
-        "ea12b921d509461376ce68c8e880bab43729a722561a9588770c0314d9852022",
         "db563645179b21fcfcf96ef4ec40aa3a380b0b5d28515f53eee0765bd8ea15d8",
         "0687c009a64693a98982faa3a80591bf2476cd897f6ad932565eb12f7f84d923",
         "c2ea84f34fd509958c3cd0c42de869bcd3010e8f427ef0f598f6b60472e373a4",
-        "2eedc9877fc68dc0648d956e032342a1140048e7a0694fb748de596af0dd1e3e"
+        "2eedc9877fc68dc0648d956e032342a1140048e7a0694fb748de596af0dd1e3e",
+        "6d5e81bb4eb6774836a0e3feac6292f665ed47de5bde09c6f6f758bc38c1de99"
       ]
     }
   ],
