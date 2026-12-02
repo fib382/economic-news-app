@@ -1,19 +1,19 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T07:06:18.775116+09:00",
+  "generated_at": "2026-12-02T16:24:16.281887+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
     {
       "title": "イラン・中東情勢",
-      "summary": "イラン・中東情勢では、Iran IRGC claims capture of unmanned US submersible Remus 600 in Strait of Hormuz / Iran Threatens More Powerful Strikes if US , Israel Attack Tehran Again / Arab News | Iran stands firm on Hormuz plan after US rejection が主な確認材料です。",
+      "summary": "イラン・中東情勢では、Arab News | Iran stands firm on Hormuz plan after US rejection / Seven conditions , one chokepoint and no talks : Iran shuts door on US negotiations over Hormuz / Iran Pressed to Make Nuclear Concessions to Revive Peace Talks With U . S .  が主な確認材料です。",
       "importance": "A",
       "source_item_ids": [
-        "fabd27d8bb9a346c64c12a836f2c451dd2ecbc36f4e3a028fada3f7f035cdc95",
-        "18ff95fb470d84e020b9fd6086ef294548e25b1ae4b88c65127c7b213d3ae078",
         "fb8cd03572dc2ff2393945dbbe96bbd21036bbcdca2c496a573b7a8ab58741af",
         "bced9d79c281e4f5a45a4eddcf30fbb65a1b48edf887f35624b9c835c30220a6",
-        "3c6acacb9660eb4f5b14bd2c79d0332668afa8fc0517678bc9b872bbe9ab2c48"
+        "3c6acacb9660eb4f5b14bd2c79d0332668afa8fc0517678bc9b872bbe9ab2c48",
+        "341bd8d345c5e4127e9384e6657acb9a0e0e9318f1206bcc8bc749225458b978",
+        "a0f8a759467682150e18cc607a14152cafc8f05fc2001909be2437b8506dadcd"
       ]
     },
     {
@@ -25,7 +25,7 @@
         "24036bbeb1d7b475f5bc1b0f33428f474048f818ed5d48a0656726767968a965",
         "4b7982c1732e02088bd25798dadf12ff23ada92d7c2604c3af900886ba89d4d2",
         "6cb395a3e945277255e096f1b2b5eeaa551e8d2710160538855d0855eca4c29c",
-        "5b33f78184877953ab12e844d6605a29e5a1c03ab5b56f9940cc368f62c86ce3"
+        "1cf67d5cf92cd580c38fca4e75632de7c57bb2651067097bc8926a20ded51550"
       ]
     },
     {
