@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T02:31:16.634795+09:00",
+  "generated_at": "2026-12-10T09:27:51.267226+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
@@ -18,23 +18,23 @@
     },
     {
       "title": "FRB",
-      "summary": "FRBでは、Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026 / Federal Reserve issues FOMC statement / Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances が主な確認材料です。",
+      "summary": "FRBでは、Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026 / Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances / Minutes of the Board's discount rate meetings on October 19 and October 28, 2026 が主な確認材料です。",
       "importance": "A",
       "source_item_ids": [
         "21f093962e8ae4105c693c2a2f9fbbfa5b982ba6b14b8e0a84a1efd1e7c6b5df",
-        "24036bbeb1d7b475f5bc1b0f33428f474048f818ed5d48a0656726767968a965",
         "4b7982c1732e02088bd25798dadf12ff23ada92d7c2604c3af900886ba89d4d2",
         "6cb395a3e945277255e096f1b2b5eeaa551e8d2710160538855d0855eca4c29c",
-        "1cf67d5cf92cd580c38fca4e75632de7c57bb2651067097bc8926a20ded51550"
+        "ad8698e718f077c91a35dcde2b0f5e41405177fa0b90c20a9c94a992a60db5d7",
+        "97f1690baa6ab217db1282db97edebc7bd835f4d31a604997c67dd8ed7440504"
       ]
     },
     {
       "title": "為替",
-      "summary": "為替では、Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions / Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans が主な確認材料です。",
+      "summary": "為替では、Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans / Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions が主な確認材料です。",
       "importance": "C",
       "source_item_ids": [
-        "2fc340e85ff5ede11d04f27d346dfcc86c057de6fe9e0ce0f38919b9b063d2fd",
-        "023d985c99fbd5edad05da483a6b0177e5df44385aa4e6b6857d49604c24f937"
+        "023d985c99fbd5edad05da483a6b0177e5df44385aa4e6b6857d49604c24f937",
+        "2fc340e85ff5ede11d04f27d346dfcc86c057de6fe9e0ce0f38919b9b063d2fd"
       ]
     },
     {
