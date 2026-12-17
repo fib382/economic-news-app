@@ -1,19 +1,19 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T11:00:12.303276+09:00",
+  "generated_at": "2026-12-17T19:42:40.523251+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
     {
       "title": "イラン・中東情勢",
-      "summary": "イラン・中東情勢では、Arab News | Iran FM says expects US answer Tuesday on plan to open Hormuz / Stocks drop and oil rises as Hormuz hopes fade / Trump Denies Offering Iran Sanctions Relief for Nuclear Concessions が主な確認材料です。",
+      "summary": "イラン・中東情勢では、Trump Denies Offering Iran Sanctions Relief for Nuclear Concessions / Iran says expects US answer Tuesday on plan to open Hormuz / Iran awaits Trump response , but threatens more attacks : What are Tehran conditions for reopening Strait of Hormuz ?  が主な確認材料です。",
       "importance": "A",
       "source_item_ids": [
-        "341bd8d345c5e4127e9384e6657acb9a0e0e9318f1206bcc8bc749225458b978",
-        "a0f8a759467682150e18cc607a14152cafc8f05fc2001909be2437b8506dadcd",
         "3d7e35c07055852d5e140905c7fbd2090d8a8254885b53b5841d25bc0ce9ab24",
         "ba46a3f0cb808d6ba819466a58f4b2d177d73ac6feae8a2f0d9c97ce96e95161",
-        "7475a4e7c627a298269022e45ab4d8f4e5e6d3920157149df7582fc339b8ad6e"
+        "7475a4e7c627a298269022e45ab4d8f4e5e6d3920157149df7582fc339b8ad6e",
+        "82d779120857cd5a2e25fc6904b6543882e4b0e9c2a3b6b1474cbcba7594bac7",
+        "7be2815ff19130a47e82269c607bf90a3d247108ed7c77cbabbe11896086b6a6"
       ]
     },
     {
@@ -51,14 +51,14 @@
     },
     {
       "title": "その他",
-      "summary": "その他では、عراقچی : جنگ و محاصره شدن ایران عامل ناامنی در تنگه هرمز است / لأول مرة منذ مايو .. برنت يرتفع 1 . 8 % إلى 111 . 5 دولار للبرميل / 1953 darbesinden 1979  daki elçilik baskınına ve bölgesel savaşa uzanan İran - ABD gerilimi が主な確認材料です。",
+      "summary": "その他では、Two envoys , two visions of spiralling Middle East war / عراقچی : جنگ و محاصره شدن ایران عامل ناامنی در تنگه هرمز است / لأول مرة منذ مايو .. برنت يرتفع 1 . 8 % إلى 111 . 5 دولار للبرميل が主な確認材料です。",
       "importance": "C",
       "source_item_ids": [
+        "61afe59ff44b99653641a51595116e38c4d75c1cff6c0f14d147434b2467c02c",
         "c2ea84f34fd509958c3cd0c42de869bcd3010e8f427ef0f598f6b60472e373a4",
         "2eedc9877fc68dc0648d956e032342a1140048e7a0694fb748de596af0dd1e3e",
         "6d5e81bb4eb6774836a0e3feac6292f665ed47de5bde09c6f6f758bc38c1de99",
-        "dca75e884cb2bb680da094bd012b68ba74d5c05c897f94fb698a7d4bde578d6c",
-        "9d8859cd132ed7046827db1e310ddb5c17a50d818646f9d4d9f4f3e187ca7ce7"
+        "dca75e884cb2bb680da094bd012b68ba74d5c05c897f94fb698a7d4bde578d6c"
       ]
     }
   ],
