@@ -1,19 +1,19 @@
 {
   "date": "2026-12-22",
-  "generated_at": "2026-12-22T04:37:05.514305+09:00",
+  "generated_at": "2026-12-22T11:58:45.626713+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
     {
       "title": "イラン・中東情勢",
-      "summary": "イラン・中東情勢では、Trump says Iran conflict will end  very soon , oil flows through Hormuz show signs of recovery / Trump denies sanctions relief offer as Tehran awaits formal U . S . response to ceasefire proposal – NaturalNews . com / Iran denies report on Araghchi offer to restore nuclear inspections for sanctions relief が主な確認材料です。",
+      "summary": "イラン・中東情勢では、Trump denies sanctions relief offer as Tehran awaits formal U . S . response to ceasefire proposal – NaturalNews . com / Iran denies report on Araghchi offer to restore nuclear inspections for sanctions relief / Iran IRGC warns Strait of Hormuz is closed after supertanker catches fire が主な確認材料です。",
       "importance": "A",
       "source_item_ids": [
-        "82d779120857cd5a2e25fc6904b6543882e4b0e9c2a3b6b1474cbcba7594bac7",
         "7be2815ff19130a47e82269c607bf90a3d247108ed7c77cbabbe11896086b6a6",
         "3f16f144515798071af6ae406845ae2c921f3d3f977c177530849f95ca8283ff",
         "daad0043be2946f22c629bece11e513d40f26618414684facb6e49d068c6c33d",
-        "f30fdb8c9644048d9dc0114678b4b4b3d46bbd9d538400c49e8e14649ca1fdac"
+        "f30fdb8c9644048d9dc0114678b4b4b3d46bbd9d538400c49e8e14649ca1fdac",
+        "84892848a352df43af8b2fdf5a43df5d82ed3c047996a56d99d4fe2205f1b502"
       ]
     },
     {
@@ -30,11 +30,11 @@
     },
     {
       "title": "為替",
-      "summary": "為替では、Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions / Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans が主な確認材料です。",
+      "summary": "為替では、Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans / Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions が主な確認材料です。",
       "importance": "C",
       "source_item_ids": [
-        "2fc340e85ff5ede11d04f27d346dfcc86c057de6fe9e0ce0f38919b9b063d2fd",
-        "023d985c99fbd5edad05da483a6b0177e5df44385aa4e6b6857d49604c24f937"
+        "023d985c99fbd5edad05da483a6b0177e5df44385aa4e6b6857d49604c24f937",
+        "2fc340e85ff5ede11d04f27d346dfcc86c057de6fe9e0ce0f38919b9b063d2fd"
       ]
     },
     {
