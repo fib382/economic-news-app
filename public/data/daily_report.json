@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T10:55:52.946900+09:00",
+  "generated_at": "2026-12-23T20:04:44.306063+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
@@ -39,14 +39,14 @@
     },
     {
       "title": "要人発言",
-      "summary": "要人発言では、Barr, Economic Conditions and Monetary Policy / Waller, Payments in the Age of AI Agents / Jefferson, The U.S. Economy and Monetary Policy が主な確認材料です。",
+      "summary": "要人発言では、Jefferson, The U.S. Economy and Monetary Policy / Bowman, Modernizing Financial Regulation: Initial Observations from eSLR / Waller, The Signaling Value of the Summary of Economic Projections が主な確認材料です。",
       "importance": "B",
       "source_item_ids": [
-        "1119762707e55b7a67240b387e750c5658c1f922d6158f93dca2648e5db9bef2",
-        "73504c17a728aaa8e21f58e790c0c1e18ed96965d92c520a5e9d09a65a203d65",
         "1085575dc81b4aa0d2ef300fa839aa5181ae17dc81e85ceaf9e5842b1098a26b",
         "a6b6669691c5306bc86d94fec4d7e6e49d8a759ede107be098f2bbcfd2e6110f",
-        "37ec6e7c3d41df5b4c66d36a9184ac728af06bb9441a23c41fdab93429991d5e"
+        "37ec6e7c3d41df5b4c66d36a9184ac728af06bb9441a23c41fdab93429991d5e",
+        "7eaeb24495679a3c3751546171778150b86bec1d9950dd703d6742a2a5f2077c",
+        "f91df83ced0aba2304a9c119050d9849c40549bbd3b3d44cea011385fce2a429"
       ]
     },
     {
