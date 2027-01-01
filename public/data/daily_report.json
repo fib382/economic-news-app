@@ -1,6 +1,6 @@
 {
   "date": "2027-01-01",
-  "generated_at": "2027-01-01T11:21:58.057549+09:00",
+  "generated_at": "2027-01-01T21:00:18.689347+09:00",
   "headline": "イラン・中東情勢、FRBが市場の主な焦点",
   "executive_summary": "重要度Aのテーマは2件です。市場データは未取得または限定的です。投資判断ではなく、公開情報の整理として確認してください。",
   "sections": [
@@ -39,14 +39,14 @@
     },
     {
       "title": "要人発言",
-      "summary": "要人発言では、Waller, The Signaling Value of the Summary of Economic Projections / Bowman, Supervisory Modernization After Silicon Valley Bank / Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism が主な確認材料です。",
+      "summary": "要人発言では、Bowman, Supervisory Modernization After Silicon Valley Bank / Waller, The Economic Outlook and Some Thoughts on Labor Market Dynamism / Bowman, The U.S. Economy and Considerations for Monetary Policy が主な確認材料です。",
       "importance": "B",
       "source_item_ids": [
-        "37ec6e7c3d41df5b4c66d36a9184ac728af06bb9441a23c41fdab93429991d5e",
         "7eaeb24495679a3c3751546171778150b86bec1d9950dd703d6742a2a5f2077c",
         "f91df83ced0aba2304a9c119050d9849c40549bbd3b3d44cea011385fce2a429",
         "f97228fab055db48b020be373a33cc82c6672d8579f49dc2c2b9a70c320b9558",
-        "1288230d983592645882d24d8dd619fcb96fab2b33c50847327e50d2e7d42dad"
+        "1288230d983592645882d24d8dd619fcb96fab2b33c50847327e50d2e7d42dad",
+        "0734a6bbffaca7ec019984da97be36557abd3126214ced998b8e3ec5dc941884"
       ]
     },
     {
